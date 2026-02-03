@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# env
+.env
+.env.*
+
+# logs
+*.log
+logs/
+
+# build/cache
+dist/
+build/
+.cache/
+coverage/
+node_modules/
+__pycache__/
+.pytest_cache/
